@@ -1,0 +1,32 @@
+name: Feature request
+description: Suggest an improvement for Folder Compare
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / use case
+      placeholder: What are you trying to do that Folder Compare makes hard today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      placeholder: Describe the smallest version of the feature that solves it.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Folder Compare stays minimal — explain how the request fits without adding UI clutter.
+    validations:
+      required: false

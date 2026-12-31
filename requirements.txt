@@ -1,0 +1,5 @@
+# Runtime
+PySide6-Essentials>=6.7.0  # Core/Gui/Widgets/Svg only - NOT the full PySide6 (Addons pull in QtWebEngine etc. and balloon the venv to ~700 MB)
+
+# Build (used by build.bat on Windows x64)
+PyInstaller>=6.0
