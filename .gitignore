@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments & pip cache (build-time only;
+# build.bat keeps its real environment outside the repo anyway)
+.venv/
+venv/
+.pip-cache/
+
+# PyInstaller build output (created by build.bat / CI)
+build/
+dist/
+*.egg-info/
+
+# Generated reports other than the committed sample
+/FolderCompare Reports/
+
+# Editors / OS
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log

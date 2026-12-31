@@ -1,0 +1,50 @@
+name: Bug report
+description: Something in Folder Compare is not working as expected
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Folder Compare version
+      placeholder: "e.g. 1.1.2 (check bottom-left of the window / the ZIP name)"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: "e.g. Windows 11 24H2, 64-bit"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Selected Folder A = ...
+        2. Selected Folder B = ...
+        3. Clicked Compare / Copy to A ...
+      description: Use dummy folder/file names only — never attach private file contents.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      placeholder: Quote any error dialog text verbatim.
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Optional. Screenshots of the app window are fine; redact personal paths if needed.
+    validations:
+      required: false
